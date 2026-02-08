@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import 'leaflet/dist/leaflet.css';
+
+@theme {
+  --color-background: #141414;
+  --color-surface: #1f2226;
+  --color-primary: #ff8c00;
+  --color-secondary: #445566;
+  --color-text: #eef1f5;
+  --color-muted: #99aabb;
+}
+
+/* Custom utility for no-scrollbar if needed, or just standard CSS */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  }
+}
